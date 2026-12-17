@@ -40,7 +40,7 @@ dependencies {
     implementation("org.xerial:sqlite-jdbc:3.55.0.0")
     implementation("com.github.albfernandez:juniversalchardet:2.5.2")
     implementation("org.apache.tika:tika-core:4.3.0")
-    implementation("com.github.oshi:oshi-core-ffm:7.8.2")
+    implementation("com.github.oshi:oshi-core-ffm:7.9.0")
 
     implementation("org.jetbrains:annotations:26.1.0")
     implementation("com.google.errorprone:error_prone_annotations:2.53.0")
