@@ -7,7 +7,7 @@ plugins {
     id("org.panteleyev.jpackageplugin") version "2.1.1"
     id("com.github.jk1.dependency-license-report") version "3.1.6"
     id("org.jetbrains.changelog") version "2.5.0"
-    id("net.researchgate.release") version "3.2.0"
+    id("net.researchgate.release") version "4.0.0"
 }
 
 group = "org.example"
